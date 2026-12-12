@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * @smplkit/browser — read feature flags and configuration in the
  * browser with a publishable key.

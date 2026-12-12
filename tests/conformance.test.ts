@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Conformance: the vendored, gutted evaluator must agree with upstream
  * json-logic-js (the library every server SDK evaluates with) on every

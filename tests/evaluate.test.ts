@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * evaluateFlag semantics — must match the server SDKs exactly:
  * env lookup → disabled check → rules in order, first truthy wins →

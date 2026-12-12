@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Bootstrap cache: the last-known payload plus its ETags, persisted in
  * `localStorage` so a returning visitor evaluates from cache immediately

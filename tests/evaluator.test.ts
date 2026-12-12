@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /** Direct unit coverage for the vendored evaluator's core mechanics. */
 import { describe, expect, it } from "vitest";
 

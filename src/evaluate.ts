@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Flag evaluation — a faithful mirror of the server TypeScript SDK's
  * `evaluateFlag` (typescript-sdk `src/flags/client.ts`). Resolution

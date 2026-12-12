@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /** Store: ingestion diffing, listeners, caches, environment derivation. */
 import { describe, expect, it, vi } from "vitest";
 

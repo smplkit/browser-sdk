@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * The flags runtime surface — typed handles whose `.get()` evaluates
  * against the local store. Method names mirror the server TypeScript

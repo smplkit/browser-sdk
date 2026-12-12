@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // Size budget, enforced in CI: this code runs in customers' customers'
 // browsers, and every kilobyte is somebody's page load. Fail the build on
 // breach rather than drifting.

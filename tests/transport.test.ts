@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Transport behaviors: poll scheduling, visibility pause/resume, offline,
  * stream supervision with backoff, the 503 poll directive, conditional

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * `SmplClient` — the entry point for `@smplkit/browser`.
  *

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Evaluation contexts — the browser-side mirror of the server SDK's
  * `Context` class, reduced to what flag evaluation needs. The server

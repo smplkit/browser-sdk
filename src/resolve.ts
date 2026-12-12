@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Config inheritance resolution — a faithful mirror of the server
  * TypeScript SDK's `src/config/resolve.ts` (the Go SDK implements the

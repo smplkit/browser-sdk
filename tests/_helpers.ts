@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Shared test doubles: a scripted fetch, a controllable EventSource, and
  * an injectable transport environment.

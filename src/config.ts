@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * The config runtime surface — mirrors the server TypeScript SDK's
  * runtime method names (`subscribe`, `getValue`, `refresh`, `onChange`).

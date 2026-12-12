@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Config resolution — mirrors the server TypeScript/Go SDKs: child
  * overrides parent, environment overrides base, deep merge of nested

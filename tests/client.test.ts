@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /** SmplClient: construction guard, bootstrap modes, runtime surface. */
 import { afterEach, describe, expect, it, vi } from "vitest";
 

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * The client's local data store: flag and config definitions, the
  * evaluation/resolution caches over them, and change notification.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Transport: how definitions reach the store, and how they stay fresh.
  *

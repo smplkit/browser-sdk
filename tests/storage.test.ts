@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /** localStorage bootstrap: persist, load, key isolation, opt-out. */
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 

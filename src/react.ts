@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * React bindings for `@smplkit/browser` — `@smplkit/browser/react`.
  *
