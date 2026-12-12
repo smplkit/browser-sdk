@@ -1,6 +1,6 @@
 # @smplkit/browser
 
-Read [Smpl Flags](https://smplkit.com) feature flags and [Smpl Config](https://smplkit.com) configuration in the browser, with a publishable key.
+Read [smplkit](https://github.com/smplkit) Flags feature flags and Config configuration in the browser, with a publishable key. smplkit is an open-source, self-hosted suite of application infrastructure: **Config**, **Flags**, **Logging**, **Audit** and **Jobs**, with Postgres as the only dependency. This SDK talks to a smplkit server that you run yourself; self-hosting docs are coming soon.
 
 - **Browser-first.** Native `EventSource` live updates, `localStorage` bootstrap for a 0ms first paint, automatic pause in background tabs and while offline. Also runs under Node 18+ for SSR and edge workers.
 - **Zero runtime dependencies.** This code runs in your users' browsers; every dependency there is supply-chain surface. The one third-party piece — the JSON Logic rule evaluator — is vendored, reduced to the operators flags actually use, and conformance-tested against the reference implementation.
@@ -86,4 +86,8 @@ Everything this SDK receives is **readable by your end users** — flag names an
 
 ## License
 
-MIT. Vendored third-party code is listed in [NOTICE](./NOTICE).
+The browser SDK is licensed under the [MIT License](LICENSE). Vendored third-party code is listed in [NOTICE](./NOTICE). The smplkit servers and console are licensed under AGPL-3.0; the SDKs and tools are MIT, so you can use them in applications under any license.
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Contributors sign a CLA the first time they open a pull request. Please report security issues privately, as described in [SECURITY.md](https://github.com/smplkit/.github/blob/main/SECURITY.md).
