@@ -52,7 +52,7 @@ jobs:
     needs: [lint, build-and-test]
     runs-on: ubuntu-latest
     steps:
-      - uses: smplkit/.github-public/actions/ci-gate@main
+      - uses: smplkit/.github/actions/ci-gate@main
         with:
           needs: ${{ toJson(needs) }}
 
@@ -76,7 +76,7 @@ jobs:
 
       - name: Prepare release
         id: prep
-        uses: smplkit/.github-public/actions/sdk-release-prepare@main
+        uses: smplkit/.github/actions/sdk-release-prepare@main
         with:
           manual_version: ${{ github.event.inputs.manual_version }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
